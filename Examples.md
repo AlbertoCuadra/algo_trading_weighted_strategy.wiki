@@ -1,5 +1,12 @@
 ### Settings BTC/USDT 4H Binance
 
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/algo_trading/blob/main/Examples/example_BTC_USDT_Binance_4H.svg" width="1400">
+</p>
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/algo_trading/blob/main/Examples/example_BTC_USDT_Binance_4H_results.svg" width="1400">
+</p>
+
 Trading type
 * Longs: true
 * Shorts: true
