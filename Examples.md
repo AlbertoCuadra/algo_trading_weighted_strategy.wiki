@@ -62,9 +62,9 @@ Strategy 4: Supertrend
 * change ATR calculation method: true
 
 Strategy 5: MA CROSS
-* MA1: 50
+* MA1: 46
 * MA1 type: EMA
 * MA1 source: close
-* MA2: 88
+* MA2: 82
 * MA2 type: EMA
 * MA source: close
